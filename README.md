@@ -9,6 +9,7 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about so
 - C/C++
 - SQL
 - HTML/CSS
+- JavaScript
 - Flask
 - Machine Learning
 - Git & GitHub
